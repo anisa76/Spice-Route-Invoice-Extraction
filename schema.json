@@ -1,0 +1,62 @@
+{
+    "type": "object",
+    "properties": {
+        "supplier_name": {
+            "type": "string"
+        },
+        "invoice_number": {
+            "type": "string"
+        },
+        "invoice_date": {
+            "type": "string"
+        },
+        "line_items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "description": {
+                        "type": "string"
+                    },
+                    "quantity": {
+                        "type": "number"
+                    },
+                    "unit_price": {
+                        "type": "number"
+                    },
+                    "line_total": {
+                        "type": "number"
+                    }
+                },
+                "required": [
+                    "description",
+                    "quantity",
+                    "unit_price",
+                    "line_total"
+                ]
+            }
+        },
+        "subtotal": {
+            "type": "number"
+        },
+        "tax": {
+            "type": "number"
+        },
+        "total": {
+            "type": "number"
+        },
+        "currency": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "supplier_name",
+        "invoice_number",
+        "invoice_date",
+        "line_items",
+        "subtotal",
+        "tax",
+        "total",
+        "currency"
+    ]
+}

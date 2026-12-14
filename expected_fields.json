@@ -1,0 +1,462 @@
+[
+    {
+        "supplier_name": "Fresh Farm Foods",
+        "invoice_number": "SR-2026-001",
+        "invoice_date": "2026-12-01",
+        "line_items": [
+            {
+                "description": "Rice",
+                "quantity": 3,
+                "unit_price": 107,
+                "line_total": 321
+            },
+            {
+                "description": "Flour",
+                "quantity": 2,
+                "unit_price": 255,
+                "line_total": 510
+            }
+        ],
+        "subtotal": 831,
+        "tax": 41.55,
+        "total": 872.55,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Royal Spice Traders",
+        "invoice_number": "SR-2026-002",
+        "invoice_date": "2026-12-02",
+        "line_items": [
+            {
+                "description": "Cooking Oil",
+                "quantity": 4,
+                "unit_price": 114,
+                "line_total": 456
+            },
+            {
+                "description": "Sugar",
+                "quantity": 3,
+                "unit_price": 260,
+                "line_total": 780
+            }
+        ],
+        "subtotal": 1236,
+        "tax": 61.8,
+        "total": 1297.8,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Green Valley Suppliers",
+        "invoice_number": "SR-2026-003",
+        "invoice_date": "2026-12-03",
+        "line_items": [
+            {
+                "description": "Red Chilli Powder",
+                "quantity": 2,
+                "unit_price": 121,
+                "line_total": 242
+            },
+            {
+                "description": "Black Pepper",
+                "quantity": 4,
+                "unit_price": 265,
+                "line_total": 1060
+            }
+        ],
+        "subtotal": 1302,
+        "tax": 65.1,
+        "total": 1367.1,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "City Wholesale Market",
+        "invoice_number": "SR-2026-004",
+        "invoice_date": "2026-12-04",
+        "line_items": [
+            {
+                "description": "Flour",
+                "quantity": 3,
+                "unit_price": 128,
+                "line_total": 384
+            },
+            {
+                "description": "Salt",
+                "quantity": 1,
+                "unit_price": 270,
+                "line_total": 270
+            }
+        ],
+        "subtotal": 654,
+        "tax": 32.7,
+        "total": 686.7,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Punjab Food Supplies",
+        "invoice_number": "SR-2026-005",
+        "invoice_date": "2026-12-05",
+        "line_items": [
+            {
+                "description": "Sugar",
+                "quantity": 4,
+                "unit_price": 135,
+                "line_total": 540
+            },
+            {
+                "description": "Turmeric",
+                "quantity": 2,
+                "unit_price": 275,
+                "line_total": 550
+            }
+        ],
+        "subtotal": 1090,
+        "tax": 54.5,
+        "total": 1144.5,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Fresh Farm Foods",
+        "invoice_number": "SR-2026-006",
+        "invoice_date": "2026-12-06",
+        "line_items": [
+            {
+                "description": "Black Pepper",
+                "quantity": 2,
+                "unit_price": 142,
+                "line_total": 284
+            },
+            {
+                "description": "Rice",
+                "quantity": 3,
+                "unit_price": 280,
+                "line_total": 840
+            }
+        ],
+        "subtotal": 1124,
+        "tax": 56.2,
+        "total": 1180.2,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Royal Spice Traders",
+        "invoice_number": "SR-2026-007",
+        "invoice_date": "2026-12-07",
+        "line_items": [
+            {
+                "description": "Salt",
+                "quantity": 3,
+                "unit_price": 149,
+                "line_total": 447
+            },
+            {
+                "description": "Cooking Oil",
+                "quantity": 4,
+                "unit_price": 285,
+                "line_total": 1140
+            }
+        ],
+        "subtotal": 1587,
+        "tax": 79.35,
+        "total": 1666.35,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Green Valley Suppliers",
+        "invoice_number": "SR-2026-008",
+        "invoice_date": "2026-12-08",
+        "line_items": [
+            {
+                "description": "Turmeric",
+                "quantity": 4,
+                "unit_price": 156,
+                "line_total": 624
+            },
+            {
+                "description": "Red Chilli Powder",
+                "quantity": 1,
+                "unit_price": 290,
+                "line_total": 290
+            }
+        ],
+        "subtotal": 914,
+        "tax": 45.7,
+        "total": 959.7,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "City Wholesale Market",
+        "invoice_number": "SR-2026-009",
+        "invoice_date": "2026-12-09",
+        "line_items": [
+            {
+                "description": "Rice",
+                "quantity": 2,
+                "unit_price": 163,
+                "line_total": 326
+            },
+            {
+                "description": "Flour",
+                "quantity": 2,
+                "unit_price": 295,
+                "line_total": 590
+            }
+        ],
+        "subtotal": 916,
+        "tax": 45.8,
+        "total": 961.8,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Punjab Food Supplies",
+        "invoice_number": "SR-2026-010",
+        "invoice_date": "2026-12-10",
+        "line_items": [
+            {
+                "description": "Cooking Oil",
+                "quantity": 3,
+                "unit_price": 170,
+                "line_total": 510
+            },
+            {
+                "description": "Sugar",
+                "quantity": 3,
+                "unit_price": 300,
+                "line_total": 900
+            }
+        ],
+        "subtotal": 1410,
+        "tax": 70.5,
+        "total": 1480.5,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Fresh Farm Foods",
+        "invoice_number": "SR-2026-011",
+        "invoice_date": "2026-12-11",
+        "line_items": [
+            {
+                "description": "Red Chilli Powder",
+                "quantity": 4,
+                "unit_price": 177,
+                "line_total": 708
+            },
+            {
+                "description": "Black Pepper",
+                "quantity": 4,
+                "unit_price": 305,
+                "line_total": 1220
+            }
+        ],
+        "subtotal": 1928,
+        "tax": 96.4,
+        "total": 2024.4,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Royal Spice Traders",
+        "invoice_number": "SR-2026-012",
+        "invoice_date": "2026-12-12",
+        "line_items": [
+            {
+                "description": "Flour",
+                "quantity": 2,
+                "unit_price": 184,
+                "line_total": 368
+            },
+            {
+                "description": "Salt",
+                "quantity": 1,
+                "unit_price": 310,
+                "line_total": 310
+            }
+        ],
+        "subtotal": 678,
+        "tax": 33.9,
+        "total": 711.9,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Green Valley Suppliers",
+        "invoice_number": "SR-2026-013",
+        "invoice_date": "2026-12-13",
+        "line_items": [
+            {
+                "description": "Sugar",
+                "quantity": 3,
+                "unit_price": 191,
+                "line_total": 573
+            },
+            {
+                "description": "Turmeric",
+                "quantity": 2,
+                "unit_price": 315,
+                "line_total": 630
+            }
+        ],
+        "subtotal": 1203,
+        "tax": 60.15,
+        "total": 1263.15,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "City Wholesale Market",
+        "invoice_number": "SR-2026-014",
+        "invoice_date": "2026-12-14",
+        "line_items": [
+            {
+                "description": "Black Pepper",
+                "quantity": 4,
+                "unit_price": 198,
+                "line_total": 792
+            },
+            {
+                "description": "Rice",
+                "quantity": 3,
+                "unit_price": 320,
+                "line_total": 960
+            }
+        ],
+        "subtotal": 1752,
+        "tax": 87.6,
+        "total": 1839.6,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Punjab Food Supplies",
+        "invoice_number": "SR-2026-015",
+        "invoice_date": "2026-12-15",
+        "line_items": [
+            {
+                "description": "Salt",
+                "quantity": 2,
+                "unit_price": 205,
+                "line_total": 410
+            },
+            {
+                "description": "Cooking Oil",
+                "quantity": 4,
+                "unit_price": 325,
+                "line_total": 1300
+            }
+        ],
+        "subtotal": 1710,
+        "tax": 85.5,
+        "total": 1795.5,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Fresh Farm Foods",
+        "invoice_number": "SR-2026-016",
+        "invoice_date": "2026-12-16",
+        "line_items": [
+            {
+                "description": "Turmeric",
+                "quantity": 3,
+                "unit_price": 212,
+                "line_total": 636
+            },
+            {
+                "description": "Red Chilli Powder",
+                "quantity": 1,
+                "unit_price": 330,
+                "line_total": 330
+            }
+        ],
+        "subtotal": 966,
+        "tax": 48.3,
+        "total": 1014.3,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Royal Spice Traders",
+        "invoice_number": "SR-2026-017",
+        "invoice_date": "2026-12-17",
+        "line_items": [
+            {
+                "description": "Rice",
+                "quantity": 4,
+                "unit_price": 219,
+                "line_total": 876
+            },
+            {
+                "description": "Flour",
+                "quantity": 2,
+                "unit_price": 335,
+                "line_total": 670
+            }
+        ],
+        "subtotal": 1546,
+        "tax": 77.3,
+        "total": 1623.3,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Green Valley Suppliers",
+        "invoice_number": "SR-2026-018",
+        "invoice_date": "2026-12-18",
+        "line_items": [
+            {
+                "description": "Cooking Oil",
+                "quantity": 2,
+                "unit_price": 226,
+                "line_total": 452
+            },
+            {
+                "description": "Sugar",
+                "quantity": 3,
+                "unit_price": 340,
+                "line_total": 1020
+            }
+        ],
+        "subtotal": 1472,
+        "tax": 73.6,
+        "total": 1545.6,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "City Wholesale Market",
+        "invoice_number": "SR-2026-019",
+        "invoice_date": "2026-12-19",
+        "line_items": [
+            {
+                "description": "Red Chilli Powder",
+                "quantity": 3,
+                "unit_price": 233,
+                "line_total": 699
+            },
+            {
+                "description": "Black Pepper",
+                "quantity": 4,
+                "unit_price": 345,
+                "line_total": 1380
+            }
+        ],
+        "subtotal": 2079,
+        "tax": 103.95,
+        "total": 2182.95,
+        "currency": "PKR"
+    },
+    {
+        "supplier_name": "Punjab Food Supplies",
+        "invoice_number": "SR-2026-020",
+        "invoice_date": "2026-12-20",
+        "line_items": [
+            {
+                "description": "Flour",
+                "quantity": 4,
+                "unit_price": 240,
+                "line_total": 960
+            },
+            {
+                "description": "Salt",
+                "quantity": 1,
+                "unit_price": 350,
+                "line_total": 350
+            }
+        ],
+        "subtotal": 1310,
+        "tax": 65.5,
+        "total": 1375.5,
+        "currency": "PKR"
+    }
+]
