@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Fresh Farm Foods
+Invoice Number: SR-2026-006
+Date: 2026-12-06
+
+ITEMS:
+
+Black Pepper | Quantity: 2 | Unit Price: PKR 142.00 | Amount: PKR 284.00
+Rice | Quantity: 3 | Unit Price: PKR 280.00 | Amount: PKR 840.00
+
+Subtotal: PKR 1124.00
+Tax (5%): PKR 56.20
+Total: PKR 1180.20
+Currency: PKR

@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Green Valley Suppliers
+Invoice Number: SR-2026-018
+Date: 2026-12-18
+
+ITEMS:
+
+Cooking Oil | Quantity: 2 | Unit Price: PKR 226.00 | Amount: PKR 452.00
+Sugar | Quantity: 3 | Unit Price: PKR 340.00 | Amount: PKR 1020.00
+
+Subtotal: PKR 1472.00
+Tax (5%): PKR 73.60
+Total: PKR 1545.60
+Currency: PKR

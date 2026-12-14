@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Fresh Farm Foods
+Invoice Number: SR-2026-011
+Date: 2026-12-11
+
+ITEMS:
+
+Red Chilli Powder | Quantity: 4 | Unit Price: PKR 177.00 | Amount: PKR 708.00
+Black Pepper | Quantity: 4 | Unit Price: PKR 305.00 | Amount: PKR 1220.00
+
+Subtotal: PKR 1928.00
+Tax (5%): PKR 96.40
+Total: PKR 2024.40
+Currency: PKR

@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Royal Spice Traders
+Invoice Number: SR-2026-007
+Date: 2026-12-07
+
+ITEMS:
+
+Salt | Quantity: 3 | Unit Price: PKR 149.00 | Amount: PKR 447.00
+Cooking Oil | Quantity: 4 | Unit Price: PKR 285.00 | Amount: PKR 1140.00
+
+Subtotal: PKR 1587.00
+Tax (5%): PKR 79.35
+Total: PKR 1666.35
+Currency: PKR

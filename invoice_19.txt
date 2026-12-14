@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: City Wholesale Market
+Invoice Number: SR-2026-019
+Date: 2026-12-19
+
+ITEMS:
+
+Red Chilli Powder | Quantity: 3 | Unit Price: PKR 233.00 | Amount: PKR 699.00
+Black Pepper | Quantity: 4 | Unit Price: PKR 345.00 | Amount: PKR 1380.00
+
+Subtotal: PKR 2079.00
+Tax (5%): PKR 103.95
+Total: PKR 2182.95
+Currency: PKR

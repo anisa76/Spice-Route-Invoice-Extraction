@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: City Wholesale Market
+Invoice Number: SR-2026-014
+Date: 2026-12-14
+
+ITEMS:
+
+Black Pepper | Quantity: 4 | Unit Price: PKR 198.00 | Amount: PKR 792.00
+Rice | Quantity: 3 | Unit Price: PKR 320.00 | Amount: PKR 960.00
+
+Subtotal: PKR 1752.00
+Tax (5%): PKR 87.60
+Total: PKR 1839.60
+Currency: PKR

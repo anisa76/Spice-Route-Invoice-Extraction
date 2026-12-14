@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Punjab Food Supplies
+Invoice Number: SR-2026-020
+Date: 2026-12-20
+
+ITEMS:
+
+Flour | Quantity: 4 | Unit Price: PKR 240.00 | Amount: PKR 960.00
+Salt | Quantity: 1 | Unit Price: PKR 350.00 | Amount: PKR 350.00
+
+Subtotal: PKR 1310.00
+Tax (5%): PKR 65.50
+Total: PKR 1375.50
+Currency: PKR

@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Green Valley Suppliers
+Invoice Number: SR-2026-003
+Date: 2026-12-03
+
+ITEMS:
+
+Red Chilli Powder | Quantity: 2 | Unit Price: PKR 121.00 | Amount: PKR 242.00
+Black Pepper | Quantity: 4 | Unit Price: PKR 265.00 | Amount: PKR 1060.00
+
+Subtotal: PKR 1302.00
+Tax (5%): PKR 65.10
+Total: PKR 1367.10
+Currency: PKR

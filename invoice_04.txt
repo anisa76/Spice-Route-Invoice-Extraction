@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: City Wholesale Market
+Invoice Number: SR-2026-004
+Date: 2026-12-04
+
+ITEMS:
+
+Flour | Quantity: 3 | Unit Price: PKR 128.00 | Amount: PKR 384.00
+Salt | Quantity: 1 | Unit Price: PKR 270.00 | Amount: PKR 270.00
+
+Subtotal: PKR 654.00
+Tax (5%): PKR 32.70
+Total: PKR 686.70
+Currency: PKR

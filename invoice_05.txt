@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Punjab Food Supplies
+Invoice Number: SR-2026-005
+Date: 2026-12-05
+
+ITEMS:
+
+Sugar | Quantity: 4 | Unit Price: PKR 135.00 | Amount: PKR 540.00
+Turmeric | Quantity: 2 | Unit Price: PKR 275.00 | Amount: PKR 550.00
+
+Subtotal: PKR 1090.00
+Tax (5%): PKR 54.50
+Total: PKR 1144.50
+Currency: PKR

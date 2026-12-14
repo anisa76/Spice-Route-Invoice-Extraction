@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Green Valley Suppliers
+Invoice Number: SR-2026-013
+Date: 2026-12-13
+
+ITEMS:
+
+Sugar | Quantity: 3 | Unit Price: PKR 191.00 | Amount: PKR 573.00
+Turmeric | Quantity: 2 | Unit Price: PKR 315.00 | Amount: PKR 630.00
+
+Subtotal: PKR 1203.00
+Tax (5%): PKR 60.15
+Total: PKR 1263.15
+Currency: PKR

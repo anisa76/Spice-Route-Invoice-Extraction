@@ -1,0 +1,17 @@
+
+SAMPLE DATA - NOT A REAL INVOICE
+
+SPICE ROUTE RESTAURANT
+Supplier: Fresh Farm Foods
+Invoice Number: SR-2026-016
+Date: 2026-12-16
+
+ITEMS:
+
+Turmeric | Quantity: 3 | Unit Price: PKR 212.00 | Amount: PKR 636.00
+Red Chilli Powder | Quantity: 1 | Unit Price: PKR 330.00 | Amount: PKR 330.00
+
+Subtotal: PKR 966.00
+Tax (5%): PKR 48.30
+Total: PKR 1014.30
+Currency: PKR
