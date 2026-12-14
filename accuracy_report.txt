@@ -1,0 +1,15 @@
+INVOICE EXTRACTION ACCURACY REPORT
+==================================
+
+supplier_name: 100.00%
+invoice_number: 100.00%
+invoice_date: 100.00%
+line_items: 100.00%
+subtotal: 100.00%
+tax: 100.00%
+total: 100.00%
+currency: 100.00%
+
+Overall Accuracy: 100.00%
+
+Dataset: 20 sample invoices

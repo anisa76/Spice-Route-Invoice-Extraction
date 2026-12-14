@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Punjab Food Supplies",
+    "invoice_number": "SR-2026-010",
+    "invoice_date": "2026-12-10",
+    "line_items": [
+        {
+            "description": "Cooking Oil",
+            "quantity": 3,
+            "unit_price": 170.0,
+            "line_total": 510.0
+        },
+        {
+            "description": "Sugar",
+            "quantity": 3,
+            "unit_price": 300.0,
+            "line_total": 900.0
+        }
+    ],
+    "subtotal": 1410.0,
+    "tax": 70.5,
+    "total": 1480.5,
+    "currency": "PKR"
+}

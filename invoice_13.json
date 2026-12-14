@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Green Valley Suppliers",
+    "invoice_number": "SR-2026-013",
+    "invoice_date": "2026-12-13",
+    "line_items": [
+        {
+            "description": "Sugar",
+            "quantity": 3,
+            "unit_price": 191.0,
+            "line_total": 573.0
+        },
+        {
+            "description": "Turmeric",
+            "quantity": 2,
+            "unit_price": 315.0,
+            "line_total": 630.0
+        }
+    ],
+    "subtotal": 1203.0,
+    "tax": 60.15,
+    "total": 1263.15,
+    "currency": "PKR"
+}

@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Fresh Farm Foods",
+    "invoice_number": "SR-2026-001",
+    "invoice_date": "2026-12-01",
+    "line_items": [
+        {
+            "description": "Rice",
+            "quantity": 3,
+            "unit_price": 107.0,
+            "line_total": 321.0
+        },
+        {
+            "description": "Flour",
+            "quantity": 2,
+            "unit_price": 255.0,
+            "line_total": 510.0
+        }
+    ],
+    "subtotal": 831.0,
+    "tax": 41.55,
+    "total": 872.55,
+    "currency": "PKR"
+}

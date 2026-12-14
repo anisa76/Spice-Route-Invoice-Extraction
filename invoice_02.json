@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Royal Spice Traders",
+    "invoice_number": "SR-2026-002",
+    "invoice_date": "2026-12-02",
+    "line_items": [
+        {
+            "description": "Cooking Oil",
+            "quantity": 4,
+            "unit_price": 114.0,
+            "line_total": 456.0
+        },
+        {
+            "description": "Sugar",
+            "quantity": 3,
+            "unit_price": 260.0,
+            "line_total": 780.0
+        }
+    ],
+    "subtotal": 1236.0,
+    "tax": 61.8,
+    "total": 1297.8,
+    "currency": "PKR"
+}

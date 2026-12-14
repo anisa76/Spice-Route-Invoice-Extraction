@@ -1,0 +1,23 @@
+{
+    "supplier_name": "City Wholesale Market",
+    "invoice_number": "SR-2026-014",
+    "invoice_date": "2026-12-14",
+    "line_items": [
+        {
+            "description": "Black Pepper",
+            "quantity": 4,
+            "unit_price": 198.0,
+            "line_total": 792.0
+        },
+        {
+            "description": "Rice",
+            "quantity": 3,
+            "unit_price": 320.0,
+            "line_total": 960.0
+        }
+    ],
+    "subtotal": 1752.0,
+    "tax": 87.6,
+    "total": 1839.6,
+    "currency": "PKR"
+}

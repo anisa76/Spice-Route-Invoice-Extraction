@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Fresh Farm Foods",
+    "invoice_number": "SR-2026-016",
+    "invoice_date": "2026-12-16",
+    "line_items": [
+        {
+            "description": "Turmeric",
+            "quantity": 3,
+            "unit_price": 212.0,
+            "line_total": 636.0
+        },
+        {
+            "description": "Red Chilli Powder",
+            "quantity": 1,
+            "unit_price": 330.0,
+            "line_total": 330.0
+        }
+    ],
+    "subtotal": 966.0,
+    "tax": 48.3,
+    "total": 1014.3,
+    "currency": "PKR"
+}

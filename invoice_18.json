@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Green Valley Suppliers",
+    "invoice_number": "SR-2026-018",
+    "invoice_date": "2026-12-18",
+    "line_items": [
+        {
+            "description": "Cooking Oil",
+            "quantity": 2,
+            "unit_price": 226.0,
+            "line_total": 452.0
+        },
+        {
+            "description": "Sugar",
+            "quantity": 3,
+            "unit_price": 340.0,
+            "line_total": 1020.0
+        }
+    ],
+    "subtotal": 1472.0,
+    "tax": 73.6,
+    "total": 1545.6,
+    "currency": "PKR"
+}

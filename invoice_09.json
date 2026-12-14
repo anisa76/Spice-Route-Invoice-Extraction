@@ -1,0 +1,23 @@
+{
+    "supplier_name": "City Wholesale Market",
+    "invoice_number": "SR-2026-009",
+    "invoice_date": "2026-12-09",
+    "line_items": [
+        {
+            "description": "Rice",
+            "quantity": 2,
+            "unit_price": 163.0,
+            "line_total": 326.0
+        },
+        {
+            "description": "Flour",
+            "quantity": 2,
+            "unit_price": 295.0,
+            "line_total": 590.0
+        }
+    ],
+    "subtotal": 916.0,
+    "tax": 45.8,
+    "total": 961.8,
+    "currency": "PKR"
+}

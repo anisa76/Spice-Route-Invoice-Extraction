@@ -1,0 +1,23 @@
+{
+    "supplier_name": "City Wholesale Market",
+    "invoice_number": "SR-2026-004",
+    "invoice_date": "2026-12-04",
+    "line_items": [
+        {
+            "description": "Flour",
+            "quantity": 3,
+            "unit_price": 128.0,
+            "line_total": 384.0
+        },
+        {
+            "description": "Salt",
+            "quantity": 1,
+            "unit_price": 270.0,
+            "line_total": 270.0
+        }
+    ],
+    "subtotal": 654.0,
+    "tax": 32.7,
+    "total": 686.7,
+    "currency": "PKR"
+}

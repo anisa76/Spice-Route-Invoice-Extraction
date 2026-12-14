@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Green Valley Suppliers",
+    "invoice_number": "SR-2026-008",
+    "invoice_date": "2026-12-08",
+    "line_items": [
+        {
+            "description": "Turmeric",
+            "quantity": 4,
+            "unit_price": 156.0,
+            "line_total": 624.0
+        },
+        {
+            "description": "Red Chilli Powder",
+            "quantity": 1,
+            "unit_price": 290.0,
+            "line_total": 290.0
+        }
+    ],
+    "subtotal": 914.0,
+    "tax": 45.7,
+    "total": 959.7,
+    "currency": "PKR"
+}

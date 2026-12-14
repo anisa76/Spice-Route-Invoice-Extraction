@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Punjab Food Supplies",
+    "invoice_number": "SR-2026-020",
+    "invoice_date": "2026-12-20",
+    "line_items": [
+        {
+            "description": "Flour",
+            "quantity": 4,
+            "unit_price": 240.0,
+            "line_total": 960.0
+        },
+        {
+            "description": "Salt",
+            "quantity": 1,
+            "unit_price": 350.0,
+            "line_total": 350.0
+        }
+    ],
+    "subtotal": 1310.0,
+    "tax": 65.5,
+    "total": 1375.5,
+    "currency": "PKR"
+}

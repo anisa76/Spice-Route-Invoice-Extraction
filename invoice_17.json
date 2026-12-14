@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Royal Spice Traders",
+    "invoice_number": "SR-2026-017",
+    "invoice_date": "2026-12-17",
+    "line_items": [
+        {
+            "description": "Rice",
+            "quantity": 4,
+            "unit_price": 219.0,
+            "line_total": 876.0
+        },
+        {
+            "description": "Flour",
+            "quantity": 2,
+            "unit_price": 335.0,
+            "line_total": 670.0
+        }
+    ],
+    "subtotal": 1546.0,
+    "tax": 77.3,
+    "total": 1623.3,
+    "currency": "PKR"
+}

@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Fresh Farm Foods",
+    "invoice_number": "SR-2026-006",
+    "invoice_date": "2026-12-06",
+    "line_items": [
+        {
+            "description": "Black Pepper",
+            "quantity": 2,
+            "unit_price": 142.0,
+            "line_total": 284.0
+        },
+        {
+            "description": "Rice",
+            "quantity": 3,
+            "unit_price": 280.0,
+            "line_total": 840.0
+        }
+    ],
+    "subtotal": 1124.0,
+    "tax": 56.2,
+    "total": 1180.2,
+    "currency": "PKR"
+}

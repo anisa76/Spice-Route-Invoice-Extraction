@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Punjab Food Supplies",
+    "invoice_number": "SR-2026-005",
+    "invoice_date": "2026-12-05",
+    "line_items": [
+        {
+            "description": "Sugar",
+            "quantity": 4,
+            "unit_price": 135.0,
+            "line_total": 540.0
+        },
+        {
+            "description": "Turmeric",
+            "quantity": 2,
+            "unit_price": 275.0,
+            "line_total": 550.0
+        }
+    ],
+    "subtotal": 1090.0,
+    "tax": 54.5,
+    "total": 1144.5,
+    "currency": "PKR"
+}

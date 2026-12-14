@@ -1,0 +1,23 @@
+{
+    "supplier_name": "City Wholesale Market",
+    "invoice_number": "SR-2026-019",
+    "invoice_date": "2026-12-19",
+    "line_items": [
+        {
+            "description": "Red Chilli Powder",
+            "quantity": 3,
+            "unit_price": 233.0,
+            "line_total": 699.0
+        },
+        {
+            "description": "Black Pepper",
+            "quantity": 4,
+            "unit_price": 345.0,
+            "line_total": 1380.0
+        }
+    ],
+    "subtotal": 2079.0,
+    "tax": 103.95,
+    "total": 2182.95,
+    "currency": "PKR"
+}

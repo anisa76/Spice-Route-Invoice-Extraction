@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Fresh Farm Foods",
+    "invoice_number": "SR-2026-011",
+    "invoice_date": "2026-12-11",
+    "line_items": [
+        {
+            "description": "Red Chilli Powder",
+            "quantity": 4,
+            "unit_price": 177.0,
+            "line_total": 708.0
+        },
+        {
+            "description": "Black Pepper",
+            "quantity": 4,
+            "unit_price": 305.0,
+            "line_total": 1220.0
+        }
+    ],
+    "subtotal": 1928.0,
+    "tax": 96.4,
+    "total": 2024.4,
+    "currency": "PKR"
+}

@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Green Valley Suppliers",
+    "invoice_number": "SR-2026-003",
+    "invoice_date": "2026-12-03",
+    "line_items": [
+        {
+            "description": "Red Chilli Powder",
+            "quantity": 2,
+            "unit_price": 121.0,
+            "line_total": 242.0
+        },
+        {
+            "description": "Black Pepper",
+            "quantity": 4,
+            "unit_price": 265.0,
+            "line_total": 1060.0
+        }
+    ],
+    "subtotal": 1302.0,
+    "tax": 65.1,
+    "total": 1367.1,
+    "currency": "PKR"
+}

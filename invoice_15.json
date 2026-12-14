@@ -1,0 +1,23 @@
+{
+    "supplier_name": "Punjab Food Supplies",
+    "invoice_number": "SR-2026-015",
+    "invoice_date": "2026-12-15",
+    "line_items": [
+        {
+            "description": "Salt",
+            "quantity": 2,
+            "unit_price": 205.0,
+            "line_total": 410.0
+        },
+        {
+            "description": "Cooking Oil",
+            "quantity": 4,
+            "unit_price": 325.0,
+            "line_total": 1300.0
+        }
+    ],
+    "subtotal": 1710.0,
+    "tax": 85.5,
+    "total": 1795.5,
+    "currency": "PKR"
+}
